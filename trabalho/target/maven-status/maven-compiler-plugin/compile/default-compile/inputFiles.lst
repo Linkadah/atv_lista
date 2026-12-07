@@ -1,0 +1,9 @@
+/home/aluno/Downloads/todolist-master/src/main/java/br/edu/ifpr/todolist/TodolistApplication.java
+/home/aluno/Downloads/todolist-master/src/main/java/br/edu/ifpr/todolist/config/SecurityConfig.java
+/home/aluno/Downloads/todolist-master/src/main/java/br/edu/ifpr/todolist/controller/TarefaController.java
+/home/aluno/Downloads/todolist-master/src/main/java/br/edu/ifpr/todolist/model/Tarefa.java
+/home/aluno/Downloads/todolist-master/src/main/java/br/edu/ifpr/todolist/model/TipoUsuario.java
+/home/aluno/Downloads/todolist-master/src/main/java/br/edu/ifpr/todolist/model/Usuario.java
+/home/aluno/Downloads/todolist-master/src/main/java/br/edu/ifpr/todolist/repository/TarefaRepository.java
+/home/aluno/Downloads/todolist-master/src/main/java/br/edu/ifpr/todolist/repository/TipoUsuarioRepository.java
+/home/aluno/Downloads/todolist-master/src/main/java/br/edu/ifpr/todolist/repository/UsuarioRepository.java
